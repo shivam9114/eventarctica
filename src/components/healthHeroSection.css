@@ -1,0 +1,162 @@
+.health-hero {
+  position: relative;
+  min-height: 200vh;
+  overflow: hidden;
+  background: #000;
+}
+
+/* SHARP BACKGROUND */
+.health-bg-base,
+.health-bg-blur {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://www.apple.com/v/apple-watch-series-11/c/images/overview/health/health_hero__bs99gittogoi_large_2x.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* BASE */
+.health-bg-base {
+  z-index: 1;
+  will-change: transform;
+}
+
+/* BLUR LAYER */
+.health-bg-blur {
+  z-index: 2;
+  filter: blur(18px);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* OVERLAY */
+.health-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0.6) 60%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+}
+
+/* CONTENT */
+.health-inner {
+  position: relative;
+  z-index: 4;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 6%;
+  display: flex;
+  flex-direction: column;
+  gap: 220px;
+}
+
+/* INTRO */
+.health-intro {
+  max-width: 80%;
+  color: #fff;
+  transition: opacity 0.4s ease;
+  padding-left: 40%;
+}
+
+.health-intro.dim {
+  opacity: 0.85;
+}
+
+.health-tag {
+  color: #5ac8fa;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+  display: inline-block;
+}
+
+.health-intro h1 {
+  font-size: 64px;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.health-intro p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* DETAILS */
+.health-details {
+  max-width: 900px;
+  color: #fff;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.health-details h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.health-desc {
+  max-width: 640px;
+  margin-bottom: 50px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* FEATURES */
+.health-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.feature span {
+  font-size: 28px;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.feature p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .health-features {
+    grid-template-columns: 1fr;
+  }
+
+  .health-intro h1 {
+    font-size: 44px;
+  }
+
+  .health-details h2 {
+    font-size: 32px;
+  }
+}
+
+
+
+.feature-icon {
+  width: 68px;
+  height: 68px;
+  margin-bottom: 14px;
+  display: block;
+  object-fit: contain;
+  filter: brightness(1.1);
+}

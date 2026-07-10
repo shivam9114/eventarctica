@@ -1,0 +1,36 @@
+.fire-cursor-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* FIRE PARTICLE */
+.fire-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(circle, #ffec8b, #ff6a00, #ff0000);
+  border-radius: 50%;
+  filter: blur(1px);
+  animation: fire-float ease-out forwards;
+}
+
+/* FIRE MOTION */
+@keyframes fire-float {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y)) scale(0.2);
+    opacity: 0;
+  }
+}
+
+/* OPTIONAL: HIDE DEFAULT CURSOR */
+/*
+body {
+  cursor: none;
+}
+*/

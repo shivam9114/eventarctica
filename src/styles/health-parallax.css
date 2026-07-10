@@ -1,0 +1,100 @@
+/* WRAPPER */
+.parallax-wrapper {
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* FIXED BACKGROUND */
+.parallax-bg {
+  position: fixed;
+  inset: 0;
+  background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee")
+    center / cover no-repeat;
+  z-index: -5;
+}
+
+/* FLOATING ELEMENT LAYER */
+.parallax-elements {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -3;
+}
+
+/* ORBS (STAGE LIGHTS) */
+.orb {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.45;
+}
+
+.orb-blue {
+  background: #115cfa;
+  top: 20%;
+  left: 10%;
+}
+
+.orb-purple {
+  background: #7c5cff;
+  top: 60%;
+  right: 15%;
+}
+
+/* LIGHT BEAM */
+.beam {
+  position: absolute;
+  width: 3px;
+  height: 420px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  left: 50%;
+  top: 10%;
+  opacity: 0.3;
+}
+
+/* ENERGY DOTS */
+.dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.25) 1px,
+    transparent 1px
+  );
+  background-size: 60px 60px;
+  opacity: 0.12;
+}
+
+/* SECTIONS */
+.parallax-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px;
+  color: white;
+}
+
+.parallax-section.dark {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* CONTENT */
+.content {
+  max-width: 520px;
+}
+
+h1,
+h2 {
+  font-size: 48px;
+}
+
+p {
+  font-size: 18px;
+  opacity: 0.85;
+}
