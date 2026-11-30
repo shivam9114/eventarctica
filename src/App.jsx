@@ -37,7 +37,7 @@ import AutoScrollGallery from "./components/AutoScrollGallery";
 import LatestInsights from "./components/LatestInsights";
 import FAQSection from "./components/FAQSection";
 import ContactCTASection from "./components/ContactCTASection";
-import ContactSplitInfo from "./components/ContactSplitInfo";
+// import ContactSplitInfo from "./components/ContactSplitInfo";
 import Footer from "./components/Footer";
 import HealthHeroSection from "./components/HealthHeroSection";
 
