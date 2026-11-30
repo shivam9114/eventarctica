@@ -25,3 +25,14 @@
     "vite": "^7.2.4"
   }
 }
+
+
+
+
+
+"scripts": {
+  "dev": "vite",
+  "build": "node -v && npm -v && vite build --debug",
+  "lint": "eslint .",
+  "preview": "vite preview"
+}
