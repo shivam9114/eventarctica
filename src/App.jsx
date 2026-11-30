@@ -37,7 +37,7 @@ import AutoScrollGallery from "./components/AutoScrollGallery";
 import LatestInsights from "./components/LatestInsights";
 import FAQSection from "./components/FAQSection";
 import ContactCTASection from "./components/ContactCTASection";
-import ContactSplitinfo from "./components/ContactSplitinfo";
+import ContactSplitInfo from "./components/ContactSplitInfo";
 import Footer from "./components/Footer";
 import HealthHeroSection from "./components/HealthHeroSection";
 
@@ -102,7 +102,7 @@ export default function App() {
      <DualVerticalImageScroll />
 
       <FAQSection />
-      {/* <ContactSplitinfo /> */}
+      {/* <ContactSplitInfo /> */}
       <ContactCTASection />
    
       {/* <TopEventPlannerCTA /> */}
