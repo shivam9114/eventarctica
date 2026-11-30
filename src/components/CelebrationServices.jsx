@@ -3,37 +3,37 @@ export default function CelebrationServices() {
     {
       title: "Holi Celebration",
       desc: "Immerse in vibrant colors and festive joy.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-holi.jpg",
+      img: "https://www.showmaker.in/Holi-Event-Organisers-in-Gurgaon.png",
       icon: "fa-briefcase",
     },
     {
       title: "Diwali Celebration",
       desc: "Illuminate your world with Diwali’s brilliance.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-diwali.jpg",
+      img: "https://contarctica.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-28-at-11.31.15-1536x1018.jpeg",
       icon: "fa-building",
     },
      {
      title: "Republic Day Celebration",
       desc: "Honour the spirit of nationhood.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-republic-day.jpg",
+      img: "https://contarctica.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-28-at-11.27.55-1536x1024.jpeg",
       icon: "fa-bolt"
     },
     {
       title: "Navratri Celebration",
       desc: "Dance to the rhythm of traditional beats.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-navratri.jpg",
+      img: "https://contarctica.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-28-at-11.35.59.jpeg",
       icon: "fa-graduation-cap"
     },
     {
       title: "New Year Celebration",
       desc: "Ring in the new year with style and sparkle.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-new-year.jpg",
+      img: "https://contarctica.com/wp-content/uploads/2023/12/WhatsApp-Image-2023-12-28-at-11.31.39-1536x1018.jpeg",
       icon: "fa-graduation-cap"
     },
     {
       title: "Christmas Celebration",
       desc: "Experience the magic of the season.",
-      img: "https://www.showtimeevent.com/assets/img/holiday/service-christmas.jpg",
+      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShrNCZU6ExzC335pF34HcscozYS3eAA9Q__DTHVhw0wyipyBIZOFadBvdz&s=10",
       icon: "fa-gift",
     },
   ];
