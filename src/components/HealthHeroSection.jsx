@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import "./HealthHeroSection.css";
+import "./healthHeroSection.css";
 
 export default function HealthHeroSection() {
   const sectionRef = useRef(null);
