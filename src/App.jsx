@@ -39,7 +39,7 @@ import FAQSection from "./components/FAQSection";
 import ContactCTASection from "./components/ContactCTASection";
 // import ContactSplitInfo from "./components/ContactSplitInfo";
 import Footer from "./components/Footer";
-import HealthHeroSection from "./components/HealthHeroSection";
+import healthHeroSection from "./components/healthHeroSection";
 
 
 
@@ -57,7 +57,7 @@ export default function App() {
       <ServicesHoverTopics />
       <CurvedScaleCarousel />
       {/* <ServicesHover /> */}
-      <HealthHeroSection /> 
+      <healthHeroSection /> 
       {/* <BrandsStrip /> */}
   
       {/* <StatsSection /> */}
